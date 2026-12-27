@@ -1,0 +1,27 @@
+{
+  "Settings": {
+    "logF_BusinessProcessName": "LeaveRequests",
+    "InputFilePath": "Data\\LeaveRequests.xlsx",
+    "InputSheetName": "Requests",
+    "ResultsFilePath": "Data\\Output\\LeaveResults.xlsx",
+    "SummaryEmailTo": "hagargamalnour@gmail.com",
+    "EmailSubject": "Leave requests summary",
+    "SmtpServer": "smtp.gmail.com",
+    "SmtpPort": 587,
+    "MailCredentialAssetName": "LeaveMailCredential"
+  },
+  "Constants": {
+    "MaxRetryNumber": 1,
+    "MaxConsecutiveSystemExceptions": 4,
+    "ExScreenshotsFolderPath": "Exceptions_Screenshots",
+    "LogMessage_GetTransactionData": "Processing Transaction Number: ",
+    "LogMessage_GetTransactionDataError": "Error getting transaction data for Transaction Number: ",
+    "LogMessage_Success": "Transaction Successful.",
+    "LogMessage_BusinessRuleException": "Business rule exception. ",
+    "LogMessage_ApplicationException": "System exception. ",
+    "ExceptionMessage_ConsecutiveErrors": "Two requests in a row failed after retry. ",
+    "RetryNumberGetTransactionItem": 2,
+    "RetryNumberSetTransactionStatus": 2,
+    "ShouldMarkJobAsFaulted": true
+  }
+}
